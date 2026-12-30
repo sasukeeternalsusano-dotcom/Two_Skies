@@ -177,7 +177,7 @@ function snMoon(x,y,r,c){X.fillStyle=c;X.beginPath();X.arc(x,y,r,.7,5.6);X.quadr
 /* ===== THE SNUDDIE: change its colours here ===== */
 var SNG={c:"#17171f",d:"#0c0c12",seam:"#59617a",fur:"#f4f1ea",heart:"#ec2c48"};
 function starS(x,y,s,c){var p=[];for(var i=0;i<10;i++){var a=-Math.PI/2+i*Math.PI/5,r=i%2?s*.45:s;p.push(x+Math.cos(a)*r,y+Math.sin(a)*r)}poly(p,c)}
-function cloudW(x,y,s){circ(x-.8*s,y,.65*s,"#fff");circ(x,y-.4*s,.85*s,"#fff");circ(x+.8*s,y,.65*s,"#fff");rr(x-1.4*s,y-.1*s,2.8*s,.75*s,.35*s,"#fff")}
+function cloudW(x,y,s){var k="#ffffff";circ(x-.8*s,y,.65*s,k);circ(x,y-.4*s,.85*s,k);circ(x+.8*s,y,.65*s,k);rr(x-1.4*s,y-.1*s,2.8*s,.75*s,.35*s,k)}
 function snugShape(x,y){X.beginPath();X.moveTo(x+4.6,y+14.4);X.lineTo(x+13.4,y+14.4);X.quadraticCurveTo(x+17,y+15,x+17.6,y+19);X.lineTo(x+18.5,y+25.6);X.quadraticCurveTo(x+18.5,y+27.6,x+16.4,y+27.6);X.lineTo(x+1.6,y+27.6);X.quadraticCurveTo(x-.5,y+27.6,x-.5,y+25.6);X.lineTo(x+.4,y+19);X.quadraticCurveTo(x+1,y+15,x+4.6,y+14.4);X.closePath()}
 function snugPocket(x,y){X.beginPath();X.moveTo(x+5.4,y+19.5);X.lineTo(x+12.6,y+19.5);X.lineTo(x+14.7,y+23);X.lineTo(x+14.4,y+26);X.lineTo(x+3.6,y+26);X.lineTo(x+3.3,y+23);X.closePath()}
 /* wide sleeve with a frosted edge; the hand pokes out of the cuff */
